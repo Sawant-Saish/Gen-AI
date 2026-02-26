@@ -1,0 +1,13 @@
+venv/
+AI_Learning/Hello_world/.env
+AI_Learning/LanGraph/.env
+AI_Learning/Prompting/.env
+AI_Learning/RAG/.env
+AI_Learning/RAG_Queue/.env
+AI_Learning/RAG_Queue/queues/.env
+AI_Learning/RAG_Queue/.env
+AI_Learning/__pycache__
+AI_Learning/RAG_Queue/__pycache__
+AI_Learning/RAG_Queue/queues/__pycache__
+AI_Learning/RAG_Queue/clients/__pycache__
+AI_Learning/Weather_agent/.env
